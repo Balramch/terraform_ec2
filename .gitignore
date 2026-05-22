@@ -1,4 +1,25 @@
+# Terraform internal
+.terraform/
+
+# State files (CRITICAL)
+*.tfstate
+*.tfstate.*
 terraform.tfstate
 terraform.tfstate.backup
-.terraform.lock.hcl.terraform/
-.terraform/
+
+# Plan files
+tfplan
+*.plan
+
+# Lock file (optional but OK to ignore in teams)
+.terraform.lock.hcl
+
+# Variables (sensitive)
+*.tfvars
+*.tfvars.json
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
