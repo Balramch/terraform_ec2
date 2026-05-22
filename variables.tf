@@ -89,7 +89,7 @@ variable "create_key_pair" {
 variable "ssh_cidr" {
   type        = string
   description = "CIDR block allowed for SSH access."
-  default     = "your-ip-address/32"
+  default     = "27.34.72.61/32"
 }
 
 variable "user_data_file" {

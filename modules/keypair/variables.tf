@@ -1,7 +1,7 @@
 variable "key_name" {
   type        = string
   description = "Name of the EC2 key pair."
-  default     = "terraform-ec2-key"
+  default     = "terraform-ec2-key-new"
 }
 
 variable "public_key_path" {

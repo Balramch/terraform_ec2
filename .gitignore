@@ -6,6 +6,8 @@
 *.tfstate.*
 terraform.tfstate
 terraform.tfstate.backup
+terraform.tfvars
+
 
 # Plan files
 tfplan
