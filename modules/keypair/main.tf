@@ -1,6 +1,5 @@
 resource "aws_key_pair" "this" {
   count      = var.create_key_pair ? 1 : 0
   key_name   = var.key_name
-
-  public_key = "/Users/balram/.ssh/id_ed25519.pub"
+  public_key = file(var.public_key_path)
 }

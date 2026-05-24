@@ -29,6 +29,7 @@ variable "security_group_id" {
 variable "key_name" {
   type        = string
   description = "Key pair name for EC2 instance SSH access."
+  default     = "terraform-ec2-key"
 }
 
 variable "user_data_file" {
